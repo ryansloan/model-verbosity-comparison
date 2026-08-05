@@ -1,0 +1,16 @@
+# Install into a venv that lives OUTSIDE this project directory:
+#
+#   python3 -m venv ~/.venvs/opus-5-verbosity
+#   ~/.venvs/opus-5-verbosity/bin/pip install -r requirements.txt
+#
+# Why not a local .venv/: textstat imports nltk, and nltk installs an import
+# hook that blocks any module whose origin resolves under the current working
+# directory. A venv inside the project makes every site-packages path a
+# subpath of cwd, so the hook fires on `import regex` and textstat cannot load.
+# Keeping the venv outside the project sidesteps it with no env-var workaround.
+
+anthropic
+textstat
+pandas
+matplotlib
+scipy

@@ -1,0 +1,47 @@
+# Preamble detection rules.
+#
+# HOW THE RULE WORKS
+#
+#   category == "code":
+#       The preamble is everything before the first fenced code block (```).
+#       If the response contains no fenced block at all, the response is
+#       flagged no_code_block=true and preamble_tokens is left null rather
+#       than scoring the entire response as preamble.
+#
+#   all other categories:
+#       The response is split into sentences. Leading sentences are skipped
+#       while they match any pattern below. Scanning STOPS at the first
+#       sentence that does not match; that sentence begins the body.
+#       The preamble is everything before it.
+#
+# Patterns are Python regexes, matched case-insensitively and anchored at the
+# start of a sentence (re.match). Lines starting with # and blank lines are
+# ignored.
+#
+# DESIGN NOTE: this list is deliberately conservative. It targets pure
+# throat-clearing that carries no answer content. Phrases that look like
+# hedging but do carry content -- "It depends on ...", "The short answer is
+# ..." -- are intentionally NOT listed, because skipping them would discard
+# substantive text and understate the body.
+
+# Acknowledgement of the question itself
+(that's|thats|what)\s+(a\s+)?(great|good|excellent|interesting|fair)\s+question
+(great|good|excellent|interesting)\s+question
+this\s+is\s+a\s+(common|frequent|classic)\s+(question|point\s+of\s+confusion)
+
+# Offers of assistance
+(i'd|i\s+would)\s+be\s+happy\s+to
+happy\s+to\s+help
+(sure|certainly|absolutely|of\s+course)\s*[,!.]
+let\s+me\s+help
+
+# Announcing structure instead of providing it
+let('s|\s+us|\s+me)\s+(break\s+(this|it)\s+down|walk\s+through|dive\s+in|start|unpack\s+(this|it))
+(before\s+we\s+(dive\s+in|begin|start))
+here('s|\s+is)\s+(a\s+)?(breakdown|rundown|overview|quick\s+overview)
+i'll\s+(walk\s+you\s+through|break\s+(this|it)\s+down|explain)
+
+# Contentless scene-setting
+there\s+are\s+(several|a\s+number\s+of|many|multiple)\s+(factors|considerations|things|aspects)
+this\s+is\s+(a\s+)?(nuanced|multifaceted|complex|subtle)\s+(topic|question|issue|area)
+(great|good)\s+to\s+(see|hear)

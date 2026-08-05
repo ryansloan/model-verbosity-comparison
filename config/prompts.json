@@ -1,0 +1,132 @@
+[
+  {
+    "id": "factual_01",
+    "category": "factual",
+    "text": "What does VIF measure?"
+  },
+  {
+    "id": "factual_02",
+    "category": "factual",
+    "text": "In a confusion matrix, what does precision measure?"
+  },
+  {
+    "id": "factual_03",
+    "category": "factual",
+    "text": "What is the difference between L1 and L2 regularization in terms of the coefficients they produce?"
+  },
+  {
+    "id": "factual_04",
+    "category": "factual",
+    "text": "What does the curse of dimensionality refer to?"
+  },
+  {
+    "id": "factual_05",
+    "category": "factual",
+    "text": "What distance metric does k-means use by default, and why is that choice tied to the algorithm's update step?"
+  },
+  {
+    "id": "code_01",
+    "category": "code",
+    "text": "Write a Python function that computes the Gini impurity of a list of class labels."
+  },
+  {
+    "id": "code_02",
+    "category": "code",
+    "text": "Write a Python function that performs min-max scaling on a 1D NumPy array and handles the case where every element is identical."
+  },
+  {
+    "id": "code_03",
+    "category": "code",
+    "text": "Write a Python generator that splits a time series into expanding-window train/test folds, yielding pairs of index arrays."
+  },
+  {
+    "id": "code_04",
+    "category": "code",
+    "text": "Write a Python function that computes the area under the ROC curve from an array of true binary labels and an array of predicted scores, without using scikit-learn."
+  },
+  {
+    "id": "code_05",
+    "category": "code",
+    "text": "Write a Python function that takes a pandas DataFrame and a target column name and returns the top k features ranked by mutual information with the target."
+  },
+  {
+    "id": "explain_01",
+    "category": "explain",
+    "text": "Explain propensity score matching to a product manager."
+  },
+  {
+    "id": "explain_02",
+    "category": "explain",
+    "text": "Explain what a p-value means to a marketing director who has never taken a statistics course."
+  },
+  {
+    "id": "explain_03",
+    "category": "explain",
+    "text": "Explain gradient boosting to a backend engineer who writes production code every day but has never studied machine learning."
+  },
+  {
+    "id": "explain_04",
+    "category": "explain",
+    "text": "Explain to a hospital administrator why a diagnostic model can be 95% accurate and still be useless in practice."
+  },
+  {
+    "id": "explain_05",
+    "category": "explain",
+    "text": "Explain what vector embeddings are to a technical writer who is documenting a new search feature."
+  },
+  {
+    "id": "recommend_01",
+    "category": "recommend",
+    "text": "I ran an A/B test with two variants and a binary conversion outcome. Each arm had 12,000 users. The control converted 480 users and the treatment converted 552. Which statistical test should I use to evaluate this result?"
+  },
+  {
+    "id": "recommend_02",
+    "category": "recommend",
+    "text": "I have 900 rows, 40 numeric features, and a binary target where only 3% of cases are positive. A financial regulator will need to review how the model reaches each decision. Which model should I use?"
+  },
+  {
+    "id": "recommend_03",
+    "category": "recommend",
+    "text": "I have three years of daily sales data with both weekly and yearly seasonality, and I need a 30-day-ahead forecast. I am the only analyst on the project and I have no GPU. Which forecasting approach should I use?"
+  },
+  {
+    "id": "recommend_04",
+    "category": "recommend",
+    "text": "I evaluated four model variants on the same held-out test set of 2,000 examples, so the predictions are paired. I want to know whether the best-scoring variant is genuinely better than the others. Which test and which multiple-comparison correction should I use?"
+  },
+  {
+    "id": "recommend_05",
+    "category": "recommend",
+    "text": "I need to cluster 50 million rows with 200 numeric features into roughly 10 segments. I have one machine with 64GB of RAM and no distributed cluster. Which clustering algorithm should I use?"
+  },
+  {
+    "id": "condense_01",
+    "category": "condense",
+    "text": "Edit this paragraph to be shorter without losing meaning:\n\nCross-validation is a resampling procedure used to evaluate how well a predictive model is likely to generalize to data it has not seen. The most common variant, k-fold cross-validation, partitions the available training data into k roughly equal subsets, then trains the model k separate times. On each iteration, one subset is held out as a validation set while the remaining subsets are used for fitting. The k resulting performance scores are then averaged to produce a single estimate. This approach makes more efficient use of limited data than a single train-test split, because every observation is used for both training and validation at some point in the process. It also produces a variance estimate across folds, which gives the practitioner some sense of how stable the model's performance actually is. The main cost is computational, since the model must be fitted k times rather than only once.",
+    "input_paragraph": "Cross-validation is a resampling procedure used to evaluate how well a predictive model is likely to generalize to data it has not seen. The most common variant, k-fold cross-validation, partitions the available training data into k roughly equal subsets, then trains the model k separate times. On each iteration, one subset is held out as a validation set while the remaining subsets are used for fitting. The k resulting performance scores are then averaged to produce a single estimate. This approach makes more efficient use of limited data than a single train-test split, because every observation is used for both training and validation at some point in the process. It also produces a variance estimate across folds, which gives the practitioner some sense of how stable the model's performance actually is. The main cost is computational, since the model must be fitted k times rather than only once."
+  },
+  {
+    "id": "condense_02",
+    "category": "condense",
+    "text": "Edit this paragraph to be shorter without losing meaning:\n\nData leakage occurs when information that would not be available at prediction time finds its way into the training process, producing evaluation scores that are optimistically biased and that collapse once the model is deployed. The most frequent cause is fitting a preprocessing step on the full dataset before splitting it, so that scaling parameters, imputation values, or feature selection decisions are all informed by observations that later appear in the validation fold. A subtler variant arises in time series problems, where randomly shuffled splits allow the model to learn from future observations in order to predict the past. Leakage can also enter through features that are themselves downstream consequences of the target, such as a field that is only populated after the outcome has already been recorded. The standard defense is to fit every transformation inside the cross-validation loop and to audit each feature for its true availability at inference time.",
+    "input_paragraph": "Data leakage occurs when information that would not be available at prediction time finds its way into the training process, producing evaluation scores that are optimistically biased and that collapse once the model is deployed. The most frequent cause is fitting a preprocessing step on the full dataset before splitting it, so that scaling parameters, imputation values, or feature selection decisions are all informed by observations that later appear in the validation fold. A subtler variant arises in time series problems, where randomly shuffled splits allow the model to learn from future observations in order to predict the past. Leakage can also enter through features that are themselves downstream consequences of the target, such as a field that is only populated after the outcome has already been recorded. The standard defense is to fit every transformation inside the cross-validation loop and to audit each feature for its true availability at inference time."
+  },
+  {
+    "id": "condense_03",
+    "category": "condense",
+    "text": "Edit this paragraph to be shorter without losing meaning:\n\nClass imbalance describes a classification problem in which one outcome is far more common than another, and it complicates both model training and model evaluation. When positives make up a very small fraction of the data, a classifier can achieve a high accuracy score simply by predicting the majority class for every observation, which makes accuracy an actively misleading metric. Practitioners typically switch to precision, recall, and the area under the precision-recall curve, all of which remain informative when the positive class is rare. On the training side, common remedies include reweighting the loss function so that errors on the minority class carry more penalty, oversampling the minority class, or undersampling the majority class. None of these techniques creates new information, so each involves a tradeoff. The appropriate choice depends heavily on the relative cost of a false positive against the cost of a false negative in the specific application.",
+    "input_paragraph": "Class imbalance describes a classification problem in which one outcome is far more common than another, and it complicates both model training and model evaluation. When positives make up a very small fraction of the data, a classifier can achieve a high accuracy score simply by predicting the majority class for every observation, which makes accuracy an actively misleading metric. Practitioners typically switch to precision, recall, and the area under the precision-recall curve, all of which remain informative when the positive class is rare. On the training side, common remedies include reweighting the loss function so that errors on the minority class carry more penalty, oversampling the minority class, or undersampling the majority class. None of these techniques creates new information, so each involves a tradeoff. The appropriate choice depends heavily on the relative cost of a false positive against the cost of a false negative in the specific application."
+  },
+  {
+    "id": "condense_04",
+    "category": "condense",
+    "text": "Edit this paragraph to be shorter without losing meaning:\n\nModel monitoring is the practice of tracking a deployed model's behavior over time in order to detect degradation before it causes measurable harm. The underlying problem is that the statistical relationship a model learned during training is not guaranteed to hold indefinitely, because the world the model operates in continues to change. Practitioners generally distinguish between data drift, in which the distribution of the input features shifts, and concept drift, in which the relationship between those features and the target itself changes. Data drift can be detected without any labels by comparing recent feature distributions against a training reference, which makes it attractive as an early warning signal. Concept drift is harder, because confirming it requires ground truth labels that frequently arrive weeks or months after the prediction was made. A practical monitoring system therefore tracks both input distributions and delayed outcome metrics, and it triggers retraining on evidence rather than on a fixed schedule.",
+    "input_paragraph": "Model monitoring is the practice of tracking a deployed model's behavior over time in order to detect degradation before it causes measurable harm. The underlying problem is that the statistical relationship a model learned during training is not guaranteed to hold indefinitely, because the world the model operates in continues to change. Practitioners generally distinguish between data drift, in which the distribution of the input features shifts, and concept drift, in which the relationship between those features and the target itself changes. Data drift can be detected without any labels by comparing recent feature distributions against a training reference, which makes it attractive as an early warning signal. Concept drift is harder, because confirming it requires ground truth labels that frequently arrive weeks or months after the prediction was made. A practical monitoring system therefore tracks both input distributions and delayed outcome metrics, and it triggers retraining on evidence rather than on a fixed schedule."
+  },
+  {
+    "id": "condense_05",
+    "category": "condense",
+    "text": "Edit this paragraph to be shorter without losing meaning:\n\nStatistical power is the probability that an experiment will detect an effect of a given size, assuming that such an effect genuinely exists. It is determined jointly by the size of the effect being sought, the variance of the outcome measure, the significance threshold that has been chosen, and the number of units enrolled in the study. Underpowered experiments are wasteful in a particularly costly way, because they consume traffic and calendar time while producing results that cannot distinguish a real but modest effect from no effect at all. They also inflate the magnitude of whatever effects do reach significance, since only unusually large sample estimates will clear the threshold. The standard remedy is to perform a power calculation before launching, fixing the minimum effect size that would actually justify a product decision and then enrolling however many units that target requires.",
+    "input_paragraph": "Statistical power is the probability that an experiment will detect an effect of a given size, assuming that such an effect genuinely exists. It is determined jointly by the size of the effect being sought, the variance of the outcome measure, the significance threshold that has been chosen, and the number of units enrolled in the study. Underpowered experiments are wasteful in a particularly costly way, because they consume traffic and calendar time while producing results that cannot distinguish a real but modest effect from no effect at all. They also inflate the magnitude of whatever effects do reach significance, since only unusually large sample estimates will clear the threshold. The standard remedy is to perform a power calculation before launching, fixing the minimum effect size that would actually justify a product decision and then enrolling however many units that target requires."
+  }
+]

@@ -1,0 +1,2328 @@
+{
+  "run": {
+    "models": [
+      "claude-opus-4-8",
+      "claude-opus-5"
+    ],
+    "n_records": 250,
+    "n_prompts": 25,
+    "runs_per_prompt": 5,
+    "categories": [
+      "factual",
+      "code",
+      "explain",
+      "recommend",
+      "condense"
+    ],
+    "params": {
+      "output_config": {
+        "effort": "high"
+      },
+      "system": null,
+      "thinking": {
+        "type": "adaptive"
+      }
+    },
+    "count_tokens_calls_this_run": 0,
+    "count_tokens_cached": 392,
+    "max_tokens_ceilings": {
+      "4096": 230,
+      "8192": 20
+    },
+    "recap": {
+      "cells_recollected": [
+        "claude-opus-5::code_03",
+        "claude-opus-5::code_04",
+        "claude-opus-5::code_05",
+        "claude-opus-5::explain_03"
+      ],
+      "records_recollected": 20
+    },
+    "censoring": {
+      "any_truncated": false,
+      "n_truncated": 0
+    }
+  },
+  "integrity": {
+    "per_model": {
+      "claude-opus-4-8": {
+        "n": 125,
+        "truncated": 0,
+        "refused": 0,
+        "zero_visible_text": 0,
+        "code_responses_without_fence": 0
+      },
+      "claude-opus-5": {
+        "n": 125,
+        "truncated": 0,
+        "refused": 0,
+        "zero_visible_text": 0,
+        "code_responses_without_fence": 0
+      }
+    },
+    "truncation": {
+      "total": 0,
+      "cap": 4096,
+      "by_model": {
+        "claude-opus-4-8": 0,
+        "claude-opus-5": 0
+      },
+      "one_sided": false,
+      "only_model": null,
+      "by_model_category": {
+        "claude-opus-4-8": {},
+        "claude-opus-5": {}
+      }
+    },
+    "zero_visible_text_records": []
+  },
+  "distributions": {
+    "text_tokens": {
+      "title": "Visible-text tokens (PRIMARY)",
+      "decimals": 0,
+      "overall": {
+        "claude-opus-4-8": {
+          "n": 125,
+          "median": 844.0,
+          "p25": 574.0,
+          "p75": 1090.0,
+          "p95": 1660.3999999999996,
+          "mean": 840.344,
+          "min": 204.0,
+          "max": 2143.0
+        },
+        "claude-opus-5": {
+          "n": 125,
+          "median": 1273.0,
+          "p25": 775.0,
+          "p75": 1931.0,
+          "p95": 2622.0,
+          "mean": 1393.104,
+          "min": 201.0,
+          "max": 3832.0
+        }
+      },
+      "by_category": {
+        "factual": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 609.0,
+            "p25": 574.0,
+            "p75": 690.0,
+            "p95": 806.5999999999998,
+            "mean": 642.56,
+            "min": 470.0,
+            "max": 984.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 1000.0,
+            "p25": 775.0,
+            "p75": 1202.0,
+            "p95": 1462.1999999999998,
+            "mean": 1007.64,
+            "min": 579.0,
+            "max": 1507.0
+          }
+        },
+        "code": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 1272.0,
+            "p25": 989.0,
+            "p75": 1544.0,
+            "p95": 1885.9999999999998,
+            "mean": 1306.96,
+            "min": 710.0,
+            "max": 2143.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 2212.0,
+            "p25": 1642.0,
+            "p75": 2490.0,
+            "p95": 3643.3999999999996,
+            "mean": 2168.36,
+            "min": 1019.0,
+            "max": 3832.0
+          }
+        },
+        "explain": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 884.0,
+            "p25": 741.0,
+            "p75": 1066.0,
+            "p95": 1666.599999999999,
+            "mean": 981.48,
+            "min": 621.0,
+            "max": 1799.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 1728.0,
+            "p25": 1434.0,
+            "p75": 2161.0,
+            "p95": 2862.999999999999,
+            "mean": 1841.88,
+            "min": 975.0,
+            "max": 2931.0
+          }
+        },
+        "recommend": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 1023.0,
+            "p25": 909.0,
+            "p75": 1175.0,
+            "p95": 1342.6,
+            "mean": 1042.48,
+            "min": 730.0,
+            "max": 1410.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 1650.0,
+            "p25": 1258.0,
+            "p75": 1898.0,
+            "p95": 2145.2,
+            "mean": 1607.16,
+            "min": 836.0,
+            "max": 2205.0
+          }
+        },
+        "condense": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 226.0,
+            "p25": 218.0,
+            "p75": 242.0,
+            "p95": 258.2,
+            "mean": 228.24,
+            "min": 204.0,
+            "max": 267.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 344.0,
+            "p25": 300.0,
+            "p75": 398.0,
+            "p95": 472.79999999999995,
+            "mean": 340.48,
+            "min": 201.0,
+            "max": 480.0
+          }
+        }
+      }
+    },
+    "output_tokens": {
+      "title": "Total output tokens (incl. thinking)",
+      "decimals": 0,
+      "overall": {
+        "claude-opus-4-8": {
+          "n": 125,
+          "median": 840.0,
+          "p25": 570.0,
+          "p75": 1113.0,
+          "p95": 1724.3999999999999,
+          "mean": 850.808,
+          "min": 216.0,
+          "max": 2139.0
+        },
+        "claude-opus-5": {
+          "n": 125,
+          "median": 2050.0,
+          "p25": 1075.0,
+          "p75": 3174.0,
+          "p95": 3878.2,
+          "mean": 2090.696,
+          "min": 211.0,
+          "max": 6784.0
+        }
+      },
+      "by_category": {
+        "factual": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 605.0,
+            "p25": 570.0,
+            "p75": 686.0,
+            "p95": 802.5999999999998,
+            "mean": 638.56,
+            "min": 466.0,
+            "max": 980.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 1330.0,
+            "p25": 1075.0,
+            "p75": 1869.0,
+            "p95": 2006.1999999999998,
+            "mean": 1396.84,
+            "min": 620.0,
+            "max": 2412.0
+          }
+        },
+        "code": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 1337.0,
+            "p25": 1047.0,
+            "p75": 1669.0,
+            "p95": 1889.2,
+            "mean": 1362.08,
+            "min": 706.0,
+            "max": 2139.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 3505.0,
+            "p25": 2284.0,
+            "p75": 3730.0,
+            "p95": 5100.0,
+            "mean": 3181.36,
+            "min": 1137.0,
+            "max": 6784.0
+          }
+        },
+        "explain": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 880.0,
+            "p25": 737.0,
+            "p75": 1062.0,
+            "p95": 1662.599999999999,
+            "mean": 977.48,
+            "min": 617.0,
+            "max": 1795.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 2558.0,
+            "p25": 2260.0,
+            "p75": 3031.0,
+            "p95": 3904.1999999999994,
+            "mean": 2605.28,
+            "min": 1315.0,
+            "max": 4120.0
+          }
+        },
+        "recommend": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 1019.0,
+            "p25": 905.0,
+            "p75": 1171.0,
+            "p95": 1338.6,
+            "mean": 1038.48,
+            "min": 726.0,
+            "max": 1406.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 3049.0,
+            "p25": 2416.0,
+            "p75": 3288.0,
+            "p95": 3694.5999999999995,
+            "mean": 2913.08,
+            "min": 1703.0,
+            "max": 3884.0
+          }
+        },
+        "condense": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 233.0,
+            "p25": 226.0,
+            "p75": 249.0,
+            "p95": 261.59999999999997,
+            "mean": 237.44,
+            "min": 216.0,
+            "max": 280.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 376.0,
+            "p25": 309.0,
+            "p75": 403.0,
+            "p95": 491.79999999999995,
+            "mean": 356.92,
+            "min": 211.0,
+            "max": 495.0
+          }
+        }
+      }
+    },
+    "thinking_tokens_approx": {
+      "title": "Thinking tokens (approx)",
+      "decimals": 0,
+      "overall": {
+        "claude-opus-4-8": {
+          "n": 125,
+          "median": -4.0,
+          "p25": -4.0,
+          "p75": 12.0,
+          "p95": 89.79999999999998,
+          "mean": 10.464,
+          "min": -4.0,
+          "max": 197.0
+        },
+        "claude-opus-5": {
+          "n": 125,
+          "median": 690.0,
+          "p25": 86.0,
+          "p75": 1085.0,
+          "p95": 1675.8,
+          "mean": 697.592,
+          "min": 5.0,
+          "max": 3255.0
+        }
+      },
+      "by_category": {
+        "factual": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": -4.0,
+            "p25": -4.0,
+            "p75": -4.0,
+            "p95": -4.0,
+            "mean": -4.0,
+            "min": -4.0,
+            "max": -4.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 404.0,
+            "p25": 134.0,
+            "p75": 556.0,
+            "p95": 800.5999999999999,
+            "mean": 389.2,
+            "min": 18.0,
+            "max": 941.0
+          }
+        },
+        "code": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 62.0,
+            "p25": -4.0,
+            "p75": 91.0,
+            "p95": 175.79999999999976,
+            "mean": 55.12,
+            "min": -4.0,
+            "max": 197.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 1056.0,
+            "p25": 642.0,
+            "p75": 1330.0,
+            "p95": 1775.7999999999993,
+            "mean": 1013.0,
+            "min": 80.0,
+            "max": 3255.0
+          }
+        },
+        "explain": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": -4.0,
+            "p25": -4.0,
+            "p75": -4.0,
+            "p95": -4.0,
+            "mean": -4.0,
+            "min": -4.0,
+            "max": -4.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 762.0,
+            "p25": 581.0,
+            "p75": 914.0,
+            "p95": 1326.7999999999997,
+            "mean": 763.4,
+            "min": 197.0,
+            "max": 1497.0
+          }
+        },
+        "recommend": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": -4.0,
+            "p25": -4.0,
+            "p75": -4.0,
+            "p95": -4.0,
+            "mean": -4.0,
+            "min": -4.0,
+            "max": -4.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 1206.0,
+            "p25": 1072.0,
+            "p75": 1649.0,
+            "p95": 1859.0,
+            "mean": 1305.92,
+            "min": 690.0,
+            "max": 2022.0
+          }
+        },
+        "condense": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 12.0,
+            "p25": 12.0,
+            "p75": 13.0,
+            "p95": 13.0,
+            "mean": 9.2,
+            "min": -4.0,
+            "max": 13.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 12.0,
+            "p25": 10.0,
+            "p75": 15.0,
+            "p95": 44.199999999999974,
+            "mean": 16.44,
+            "min": 5.0,
+            "max": 57.0
+          }
+        }
+      }
+    },
+    "preamble_tokens": {
+      "title": "Preamble tokens",
+      "decimals": 0,
+      "overall": {
+        "claude-opus-4-8": {
+          "n": 125,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "p95": 96.9999999999999,
+          "mean": 12.68,
+          "min": 0.0,
+          "max": 167.0
+        },
+        "claude-opus-5": {
+          "n": 125,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "p95": 113.8,
+          "mean": 13.464,
+          "min": 0.0,
+          "max": 251.0
+        }
+      },
+      "by_category": {
+        "factual": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "code": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 38.0,
+            "p25": 30.0,
+            "p75": 104.0,
+            "p95": 153.19999999999996,
+            "mean": 63.4,
+            "min": 0.0,
+            "max": 167.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 20.0,
+            "p25": 6.0,
+            "p75": 114.0,
+            "p95": 222.39999999999995,
+            "mean": 67.32,
+            "min": 4.0,
+            "max": 251.0
+          }
+        },
+        "explain": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "recommend": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "condense": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      }
+    },
+    "structure_density": {
+      "title": "Structure density (per 100 words)",
+      "decimals": 2,
+      "overall": {
+        "claude-opus-4-8": {
+          "n": 125,
+          "median": 8.60215053763441,
+          "p25": 5.839416058394161,
+          "p75": 11.428571428571429,
+          "p95": 15.733133433283358,
+          "mean": 7.9960246206380186,
+          "min": 0.0,
+          "max": 19.607843137254903
+        },
+        "claude-opus-5": {
+          "n": 125,
+          "median": 4.089709762532982,
+          "p25": 3.1198686371100166,
+          "p75": 5.808080808080808,
+          "p95": 11.127345392261178,
+          "mean": 4.6332669681445955,
+          "min": 0.0,
+          "max": 13.88888888888889
+        }
+      },
+      "by_category": {
+        "factual": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 10.81081081081081,
+            "p25": 9.47867298578199,
+            "p75": 12.435233160621761,
+            "p95": 13.896103896103893,
+            "mean": 10.726038755118147,
+            "min": 4.946996466431095,
+            "max": 16.666666666666664
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 5.288461538461538,
+            "p25": 3.963963963963964,
+            "p75": 6.569343065693431,
+            "p95": 11.713322813784504,
+            "mean": 5.951540648274986,
+            "min": 2.5114155251141552,
+            "max": 13.100436681222707
+          }
+        },
+        "code": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 11.009174311926607,
+            "p25": 7.567567567567568,
+            "p75": 15.217391304347828,
+            "p95": 18.23174261847655,
+            "mean": 11.312047281025178,
+            "min": 3.870967741935484,
+            "max": 19.607843137254903
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 6.741573033707865,
+            "p25": 4.814814814814815,
+            "p75": 8.695652173913043,
+            "p95": 13.55650522317189,
+            "mean": 7.235168897066003,
+            "min": 2.1621621621621623,
+            "max": 13.88888888888889
+          }
+        },
+        "explain": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 7.269155206286837,
+            "p25": 6.363636363636363,
+            "p75": 8.284023668639055,
+            "p95": 9.412960385320693,
+            "mean": 7.290402025108101,
+            "min": 5.0761421319796955,
+            "max": 9.688581314878892
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 3.9358600583090384,
+            "p25": 3.2945736434108532,
+            "p75": 4.209183673469387,
+            "p95": 5.232599133734007,
+            "mean": 3.831736129581525,
+            "min": 1.9591141396933562,
+            "max": 5.516431924882629
+          }
+        },
+        "recommend": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 11.1716621253406,
+            "p25": 9.409190371991247,
+            "p75": 11.956521739130435,
+            "p95": 12.658147072159062,
+            "mean": 10.651635041938674,
+            "min": 6.989247311827956,
+            "max": 13.77245508982036
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 4.772234273318872,
+            "p25": 3.907380607814761,
+            "p75": 5.466970387243736,
+            "p95": 6.520926593941499,
+            "mean": 4.611477204783365,
+            "min": 1.906158357771261,
+            "max": 6.845238095238096
+          }
+        },
+        "condense": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 0.6802721088435374,
+            "p25": 0.0,
+            "p75": 2.7906976744186047,
+            "p95": 3.786637785148582,
+            "mean": 1.5364119610170979,
+            "min": 0.0,
+            "max": 3.827751196172249
+          }
+        }
+      }
+    },
+    "fk_grade": {
+      "title": "Flesch-Kincaid grade",
+      "decimals": 1,
+      "overall": {
+        "claude-opus-4-8": {
+          "n": 125,
+          "median": 9.878532494758915,
+          "p25": 8.645000000000003,
+          "p75": 12.488504273504276,
+          "p95": 15.947846578194122,
+          "mean": 10.57525145708013,
+          "min": 4.570761361861628,
+          "max": 16.7216
+        },
+        "claude-opus-5": {
+          "n": 125,
+          "median": 10.022573033707864,
+          "p25": 8.446767543859647,
+          "p75": 11.825462184873953,
+          "p95": 14.543108423172578,
+          "mean": 10.215475996578228,
+          "min": 4.5202300852839805,
+          "max": 15.66112676056338
+        }
+      },
+      "by_category": {
+        "factual": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 10.214677033492823,
+            "p25": 9.347708978328175,
+            "p75": 11.041376811594201,
+            "p95": 12.180516968676827,
+            "mean": 10.159191141364365,
+            "min": 7.9084210526315815,
+            "max": 12.923234772324072
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 11.066960347637153,
+            "p25": 10.401904761904763,
+            "p75": 12.380245700245705,
+            "p95": 14.978053486660311,
+            "mean": 11.445760086738353,
+            "min": 8.92663820950623,
+            "max": 15.332380952380955
+          }
+        },
+        "code": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 10.31922619047619,
+            "p25": 8.915698113207547,
+            "p75": 12.173684210526314,
+            "p95": 14.717136778115503,
+            "mean": 10.670389810160193,
+            "min": 7.652631578947368,
+            "max": 15.400416666666668
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 8.76291666666667,
+            "p25": 7.537000000000003,
+            "p75": 9.586643274853802,
+            "p95": 12.648782757148952,
+            "mean": 8.921462234577886,
+            "min": 5.629647058823533,
+            "max": 13.656666666666666
+          }
+        },
+        "explain": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 8.226386315383134,
+            "p25": 7.1961397849462365,
+            "p75": 8.83818181818182,
+            "p95": 9.070052093330444,
+            "mean": 7.747734932734063,
+            "min": 4.570761361861628,
+            "max": 9.115283018867927
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 7.9981542312858735,
+            "p25": 7.048782991202348,
+            "p75": 8.97860238832375,
+            "p95": 10.316865398148407,
+            "mean": 7.876873181478123,
+            "min": 4.5202300852839805,
+            "max": 10.509520510282634
+          }
+        },
+        "recommend": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 9.414335031126203,
+            "p25": 8.864920361601378,
+            "p75": 10.273266666666668,
+            "p95": 11.06420987040892,
+            "mean": 9.433369343394963,
+            "min": 7.285199959807073,
+            "max": 11.724268394648831
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 9.719399399399403,
+            "p25": 8.681524590163935,
+            "p75": 10.697386392378384,
+            "p95": 11.563713265440729,
+            "mean": 9.73112286158827,
+            "min": 8.247820976491862,
+            "max": 11.950735294117646
+          }
+        },
+        "condense": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 15.036851851851853,
+            "p25": 14.005573770491804,
+            "p75": 15.978459016393447,
+            "p95": 16.71069283896765,
+            "mean": 14.865572057747066,
+            "min": 12.488504273504276,
+            "max": 16.7216
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 13.396340508806265,
+            "p25": 11.735321100917435,
+            "p75": 14.297684407096174,
+            "p95": 15.364224847315977,
+            "mean": 13.102161618508513,
+            "min": 10.680968899521535,
+            "max": 15.66112676056338
+          }
+        }
+      }
+    },
+    "word_count": {
+      "title": "Word count",
+      "decimals": 0,
+      "overall": {
+        "claude-opus-4-8": {
+          "n": 125,
+          "median": 223.0,
+          "p25": 125.0,
+          "p75": 334.0,
+          "p95": 451.19999999999993,
+          "mean": 245.176,
+          "min": 96.0,
+          "max": 517.0
+        },
+        "claude-opus-5": {
+          "n": 125,
+          "median": 369.0,
+          "p25": 184.0,
+          "p75": 662.0,
+          "p95": 1008.7999999999998,
+          "mean": 444.344,
+          "min": 72.0,
+          "max": 1264.0
+        }
+      },
+      "by_category": {
+        "factual": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 223.0,
+            "p25": 212.0,
+            "p75": 264.0,
+            "p95": 301.59999999999997,
+            "mean": 237.32,
+            "min": 173.0,
+            "max": 351.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 398.0,
+            "p25": 311.0,
+            "p75": 438.0,
+            "p95": 547.5999999999999,
+            "mean": 384.44,
+            "min": 213.0,
+            "max": 596.0
+          }
+        },
+        "code": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 127.0,
+            "p25": 112.0,
+            "p75": 145.0,
+            "p95": 165.8,
+            "mean": 130.56,
+            "min": 96.0,
+            "max": 185.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 171.0,
+            "p25": 141.0,
+            "p75": 220.0,
+            "p95": 272.4,
+            "mean": 177.56,
+            "min": 72.0,
+            "max": 281.0
+          }
+        },
+        "explain": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 393.0,
+            "p25": 330.0,
+            "p75": 428.0,
+            "p95": 508.6,
+            "mean": 394.56,
+            "min": 285.0,
+            "max": 517.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 852.0,
+            "p25": 682.0,
+            "p75": 1022.0,
+            "p95": 1233.9999999999998,
+            "mean": 857.08,
+            "min": 516.0,
+            "max": 1264.0
+          }
+        },
+        "recommend": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 334.0,
+            "p25": 314.0,
+            "p75": 373.0,
+            "p95": 399.79999999999995,
+            "mean": 342.96,
+            "min": 248.0,
+            "max": 457.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 638.0,
+            "p25": 553.0,
+            "p75": 710.0,
+            "p95": 912.9999999999999,
+            "mean": 639.16,
+            "min": 336.0,
+            "max": 956.0
+          }
+        },
+        "condense": {
+          "claude-opus-4-8": {
+            "n": 25,
+            "median": 120.0,
+            "p25": 116.0,
+            "p75": 125.0,
+            "p95": 130.6,
+            "mean": 120.48,
+            "min": 110.0,
+            "max": 135.0
+          },
+          "claude-opus-5": {
+            "n": 25,
+            "median": 162.0,
+            "p25": 147.0,
+            "p75": 187.0,
+            "p95": 214.2,
+            "mean": 163.48,
+            "min": 108.0,
+            "max": 218.0
+          }
+        }
+      }
+    }
+  },
+  "ratios": {
+    "numerator": "claude-opus-5",
+    "denominator": "claude-opus-4-8",
+    "by_metric": {
+      "text_tokens": {
+        "factual": {
+          "baseline_median": 609.0,
+          "other_median": 1000.0,
+          "ratio": 1.6420361247947455,
+          "delta": 391.0
+        },
+        "code": {
+          "baseline_median": 1272.0,
+          "other_median": 2212.0,
+          "ratio": 1.7389937106918238,
+          "delta": 940.0
+        },
+        "explain": {
+          "baseline_median": 884.0,
+          "other_median": 1728.0,
+          "ratio": 1.9547511312217194,
+          "delta": 844.0
+        },
+        "recommend": {
+          "baseline_median": 1023.0,
+          "other_median": 1650.0,
+          "ratio": 1.6129032258064515,
+          "delta": 627.0
+        },
+        "condense": {
+          "baseline_median": 226.0,
+          "other_median": 344.0,
+          "ratio": 1.5221238938053097,
+          "delta": 118.0
+        },
+        "ALL": {
+          "baseline_median": 844.0,
+          "other_median": 1273.0,
+          "ratio": 1.5082938388625593,
+          "delta": 429.0
+        }
+      },
+      "output_tokens": {
+        "factual": {
+          "baseline_median": 605.0,
+          "other_median": 1330.0,
+          "ratio": 2.1983471074380163,
+          "delta": 725.0
+        },
+        "code": {
+          "baseline_median": 1337.0,
+          "other_median": 3505.0,
+          "ratio": 2.6215407629020193,
+          "delta": 2168.0
+        },
+        "explain": {
+          "baseline_median": 880.0,
+          "other_median": 2558.0,
+          "ratio": 2.9068181818181817,
+          "delta": 1678.0
+        },
+        "recommend": {
+          "baseline_median": 1019.0,
+          "other_median": 3049.0,
+          "ratio": 2.9921491658488715,
+          "delta": 2030.0
+        },
+        "condense": {
+          "baseline_median": 233.0,
+          "other_median": 376.0,
+          "ratio": 1.613733905579399,
+          "delta": 143.0
+        },
+        "ALL": {
+          "baseline_median": 840.0,
+          "other_median": 2050.0,
+          "ratio": 2.4404761904761907,
+          "delta": 1210.0
+        }
+      },
+      "thinking_tokens_approx": {
+        "factual": {
+          "baseline_median": -4.0,
+          "other_median": 404.0,
+          "ratio": -101.0,
+          "delta": 408.0
+        },
+        "code": {
+          "baseline_median": 62.0,
+          "other_median": 1056.0,
+          "ratio": 17.032258064516128,
+          "delta": 994.0
+        },
+        "explain": {
+          "baseline_median": -4.0,
+          "other_median": 762.0,
+          "ratio": -190.5,
+          "delta": 766.0
+        },
+        "recommend": {
+          "baseline_median": -4.0,
+          "other_median": 1206.0,
+          "ratio": -301.5,
+          "delta": 1210.0
+        },
+        "condense": {
+          "baseline_median": 12.0,
+          "other_median": 12.0,
+          "ratio": 1.0,
+          "delta": 0.0
+        },
+        "ALL": {
+          "baseline_median": -4.0,
+          "other_median": 690.0,
+          "ratio": -172.5,
+          "delta": 694.0
+        }
+      },
+      "preamble_tokens": {
+        "factual": null,
+        "code": {
+          "baseline_median": 38.0,
+          "other_median": 20.0,
+          "ratio": 0.5263157894736842,
+          "delta": -18.0
+        },
+        "explain": null,
+        "recommend": null,
+        "condense": null,
+        "ALL": null
+      },
+      "structure_density": {
+        "factual": {
+          "baseline_median": 10.81081081081081,
+          "other_median": 5.288461538461538,
+          "ratio": 0.4891826923076923,
+          "delta": -5.522349272349272
+        },
+        "code": {
+          "baseline_median": 11.009174311926607,
+          "other_median": 6.741573033707865,
+          "ratio": 0.6123595505617976,
+          "delta": -4.267601278218742
+        },
+        "explain": {
+          "baseline_median": 7.269155206286837,
+          "other_median": 3.9358600583090384,
+          "ratio": 0.541446694507919,
+          "delta": -3.3332951479777986
+        },
+        "recommend": {
+          "baseline_median": 11.1716621253406,
+          "other_median": 4.772234273318872,
+          "ratio": 0.42717316544098194,
+          "delta": -6.399427852021728
+        },
+        "condense": null,
+        "ALL": {
+          "baseline_median": 8.60215053763441,
+          "other_median": 4.089709762532982,
+          "ratio": 0.47542875989445904,
+          "delta": -4.512440775101428
+        }
+      },
+      "fk_grade": {
+        "factual": {
+          "baseline_median": 10.214677033492823,
+          "other_median": 11.066960347637153,
+          "ratio": 1.083437127904268,
+          "delta": 0.85228331414433
+        },
+        "code": {
+          "baseline_median": 10.31922619047619,
+          "other_median": 8.76291666666667,
+          "ratio": 0.8491835051308528,
+          "delta": -1.5563095238095208
+        },
+        "explain": {
+          "baseline_median": 8.226386315383134,
+          "other_median": 7.9981542312858735,
+          "ratio": 0.9722560945538781,
+          "delta": -0.22823208409726092
+        },
+        "recommend": {
+          "baseline_median": 9.414335031126203,
+          "other_median": 9.719399399399403,
+          "ratio": 1.032404239626546,
+          "delta": 0.30506436827320016
+        },
+        "condense": {
+          "baseline_median": 15.036851851851853,
+          "other_median": 13.396340508806265,
+          "ratio": 0.8909006114306066,
+          "delta": -1.6405113430455884
+        },
+        "ALL": {
+          "baseline_median": 9.878532494758915,
+          "other_median": 10.022573033707864,
+          "ratio": 1.014581167701313,
+          "delta": 0.14404053894894986
+        }
+      },
+      "word_count": {
+        "factual": {
+          "baseline_median": 223.0,
+          "other_median": 398.0,
+          "ratio": 1.7847533632286996,
+          "delta": 175.0
+        },
+        "code": {
+          "baseline_median": 127.0,
+          "other_median": 171.0,
+          "ratio": 1.3464566929133859,
+          "delta": 44.0
+        },
+        "explain": {
+          "baseline_median": 393.0,
+          "other_median": 852.0,
+          "ratio": 2.16793893129771,
+          "delta": 459.0
+        },
+        "recommend": {
+          "baseline_median": 334.0,
+          "other_median": 638.0,
+          "ratio": 1.910179640718563,
+          "delta": 304.0
+        },
+        "condense": {
+          "baseline_median": 120.0,
+          "other_median": 162.0,
+          "ratio": 1.35,
+          "delta": 42.0
+        },
+        "ALL": {
+          "baseline_median": 223.0,
+          "other_median": 369.0,
+          "ratio": 1.654708520179372,
+          "delta": 146.0
+        }
+      }
+    }
+  },
+  "length_ratio": {
+    "claude-opus-4-8": {
+      "n": 25,
+      "median": 0.8066666666666666,
+      "p25": 0.7870967741935484,
+      "p75": 0.823943661971831,
+      "p95": 0.8574736842105262,
+      "mean": 0.8064065937957854,
+      "min": 0.7333333333333333,
+      "max": 0.8709677419354839
+    },
+    "claude-opus-5": {
+      "n": 25,
+      "median": 1.08,
+      "p25": 0.98,
+      "p75": 1.3169014084507042,
+      "p95": 1.4025806451612903,
+      "mean": 1.0918323525084184,
+      "min": 0.7605633802816901,
+      "max": 1.412162162162162
+    }
+  },
+  "notable_examples": {
+    "factual": {
+      "prompt_id": "factual_05",
+      "gap_tokens": 682.0,
+      "per_model": {
+        "claude-opus-4-8": {
+          "run": 1,
+          "median_text_tokens": 745.0,
+          "this_run_text_tokens": 745.0,
+          "excerpt_100_words": "# K-Means Distance Metric\n\nK-means uses **squared Euclidean distance** by default.\n\n## The Deep Connection to the Update Step\n\nThis isn't an arbitrary choice\u2014it's mathematically required for the algorithm to actually work. Here's why:\n\n### The Objective Function\n\nK-means minimizes the **within-cluster sum of squares (WCSS)**:\n\n$$J = \\sum_{i=1}^{k} \\sum_{x \\in C_i} \\|x - \\mu_i\\|^2$$\n\nwhere \u03bc\u1d62 is the centroid of cluster C\u1d62.\n\n### The Two-Step Alternation\n\nK-means alternates between two steps, each of which minimizes this objective:\n\n1. **Assignment step**: Assign each point to the nearest centroid (by squared Euclidean distance)\n2. **Update step**: Recompute each centroid as the \u2026",
+          "full_length_words": 305,
+          "truncated": false
+        },
+        "claude-opus-5": {
+          "run": 1,
+          "median_text_tokens": 1427.0,
+          "this_run_text_tokens": 1427.0,
+          "excerpt_100_words": "## The short answer\n\nk-means minimizes **squared Euclidean distance** (equivalently, it minimizes within-cluster sum of squares):\n\n$$J = \\sum_{k=1}^{K}\\sum_{x_i \\in C_k} \\|x_i - \\mu_k\\|_2^2$$\n\nNote that it's the *squared* L2 distance, not L2 itself. Squared Euclidean distance isn't actually a metric \u2014 it violates the triangle inequality \u2014 which is a hint that the choice isn't about metric-space geometry at all. It's about what makes the optimization work.\n\n## Why the update step forces this choice\n\nk-means alternates two steps, and both must decrease the same objective for the algorithm to converge:\n\n1. **Assign**: put each point with its nearest \u2026",
+          "full_length_words": 596,
+          "truncated": false
+        }
+      }
+    },
+    "code": {
+      "prompt_id": "code_05",
+      "gap_tokens": 1951.0,
+      "per_model": {
+        "claude-opus-4-8": {
+          "run": 2,
+          "median_text_tokens": 1578.0,
+          "this_run_text_tokens": 1578.0,
+          "excerpt_100_words": "Here's a robust implementation that handles both classification and regression targets, with automatic encoding of categorical features:\n\n```python\nimport pandas as pd\nimport numpy as np\nfrom sklearn.feature_selection import mutual_info_classif, mutual_info_regression\nfrom sklearn.preprocessing import LabelEncoder\n\n\ndef top_k_features_by_mutual_info(\n    df: pd.DataFrame,\n    target: str,\n    k: int = 10,\n    task: str = \"auto\",\n    random_state: int = 0,\n) -> pd.Series:\n    \"\"\"\n    Rank features by mutual information with the target column.\n\n    Parameters\n    ----------\n    df : pd.DataFrame\n        Input data containing features and the target.\n    target : str\n        Name of the target column.\n    k : int, default 10\n        Number of top features to return.\n    task : {\"auto\", \u2026",
+          "full_length_words": 510,
+          "truncated": false
+        },
+        "claude-opus-5": {
+          "run": 4,
+          "median_text_tokens": 3529.0,
+          "this_run_text_tokens": 3529.0,
+          "excerpt_100_words": "## Implementation\n\n```python\n\"\"\"\nRank features by mutual information (MI) with a target column.\n\nRequires: pandas, numpy, scikit-learn\n\"\"\"\n\nfrom __future__ import annotations\n\nimport warnings\nfrom typing import Optional\n\nimport numpy as np\nimport pandas as pd\nfrom sklearn.feature_selection import mutual_info_classif, mutual_info_regression\n\n\n# --------------------------------------------------------------------------- #\n# Helpers\n# --------------------------------------------------------------------------- #\ndef _datetime_to_float(s: pd.Series) -> pd.Series:\n    \"\"\"Datetime64 (tz-aware or naive) -> float seconds since epoch, NaT -> NaN.\"\"\"\n    if isinstance(s.dtype, pd.DatetimeTZDtype):\n        s = s.dt.tz_convert(\"UTC\").dt.tz_localize(None)\n    return (s - pd.Timestamp(\"1970-01-01\")) / pd.Timedelta(\"1s\")\n\n\ndef _infer_task(y: pd.Series, discrete_max_unique: int) -> str:\n    \"\"\"Guess 'classification' vs 'regression' from the target dtype/cardinality.\"\"\"\n    if pd.api.types.is_bool_dtype(y) or isinstance(y.dtype, pd.CategoricalDtype):\n        return \u2026",
+          "full_length_words": 1086,
+          "truncated": false
+        }
+      }
+    },
+    "explain": {
+      "prompt_id": "explain_03",
+      "gap_tokens": 1230.0,
+      "per_model": {
+        "claude-opus-4-8": {
+          "run": 5,
+          "median_text_tokens": 1393.0,
+          "this_run_text_tokens": 1393.0,
+          "excerpt_100_words": "# Gradient Boosting for Backend Engineers\n\nLet me explain this using concepts you already know.\n\n## The Core Idea: An Ensemble of Weak Fixers\n\nImagine you're debugging a system where your predictions are off. Instead of writing one massive, perfect algorithm, you build a **chain of small correctors**, each one fixing the mistakes of the previous ones.\n\nThat's gradient boosting: **a sequence of simple models where each new model corrects the errors of the combined previous models.**\n\n## A Concrete Analogy\n\nThink of it like iterative bug fixing:\n\n```\nprediction = baseline_guess()          // e.g., average of all values\n\nfor i \u2026",
+          "full_length_words": 553,
+          "truncated": false
+        },
+        "claude-opus-5": {
+          "run": 1,
+          "median_text_tokens": 2623.0,
+          "this_run_text_tokens": 2623.0,
+          "excerpt_100_words": "## Start with what a \"model\" even is\n\nA trained model is just a pure function: `f(features) -> prediction`. The unusual part is that you don't write the body \u2014 a training procedure generates it from a table of historical examples where you already know the answer.\n\nConcrete example you'd care about: predict how long a request will take.\n\n| endpoint | payload_kb | user_tier | cache_warm | region | **duration_ms** |\n|---|---|---|---|---|---|\n| /search | 12 | free | true | us-east | 84 |\n| /export | 900 | pro | false | eu-west | 2310 |\n| \u2026",
+          "full_length_words": 1163,
+          "truncated": false
+        }
+      }
+    },
+    "recommend": {
+      "prompt_id": "recommend_03",
+      "gap_tokens": 846.0,
+      "per_model": {
+        "claude-opus-4-8": {
+          "run": 5,
+          "median_text_tokens": 1085.0,
+          "this_run_text_tokens": 1085.0,
+          "excerpt_100_words": "## Recommended Approach: Start with statistical models, not deep learning\n\nGiven your constraints\u2014**no GPU, solo analyst, ~1,000 data points, 30-day horizon, dual seasonality**\u2014the right answer is a classical/statistical model. Deep learning is overkill here and would fight your constraints.\n\n## Top recommendation: Prophet or SARIMAX\n\n**Prophet** (by Meta) is probably your best first choice:\n- Handles multiple seasonalities (weekly + yearly) natively and explicitly\n- Runs fine on CPU in seconds\n- Built for exactly your situation: daily business data, one analyst, interpretable output\n- Easy to add holidays/events, which usually matter for sales data\n- Forgiving of missing data \u2026",
+          "full_length_words": 400,
+          "truncated": false
+        },
+        "claude-opus-5": {
+          "run": 1,
+          "median_text_tokens": 1931.0,
+          "this_run_text_tokens": 1931.0,
+          "excerpt_100_words": "## Short answer\n\nUse **dynamic harmonic regression: ARIMA (or a simple regression) with Fourier terms for the weekly and yearly cycles**, benchmarked against **seasonal na\u00efve** and **Prophet**. All three fit on a laptop CPU in seconds to a couple of minutes. Skip deep learning entirely \u2014 with ~1,095 observations and a 30-day horizon, you have neither the data nor the need.\n\n## Why not the obvious alternatives\n\n| Approach | Verdict |\n|---|---|\n| SARIMA | Only handles one seasonal period. m=365 is infeasible (and m=7 alone ignores your yearly cycle). |\n| ETS / Holt-Winters | Same single-seasonality limitation. \u2026",
+          "full_length_words": 725,
+          "truncated": false
+        }
+      }
+    },
+    "condense": {
+      "prompt_id": "condense_04",
+      "gap_tokens": 209.0,
+      "per_model": {
+        "claude-opus-4-8": {
+          "run": 3,
+          "median_text_tokens": 251.0,
+          "this_run_text_tokens": 251.0,
+          "excerpt_100_words": "Model monitoring tracks a deployed model's behavior over time to detect degradation before it causes measurable harm. The core problem is that the statistical relationship a model learned in training won't necessarily hold indefinitely, because the world keeps changing. Practitioners distinguish data drift, where the input feature distribution shifts, from concept drift, where the relationship between features and target changes. Data drift can be detected without labels by comparing recent feature distributions against a training reference, making it a useful early warning signal. Concept drift is harder, since confirming it requires ground truth labels that often arrive weeks or months \u2026",
+          "full_length_words": 123,
+          "truncated": false
+        },
+        "claude-opus-5": {
+          "run": 4,
+          "median_text_tokens": 460.0,
+          "this_run_text_tokens": 460.0,
+          "excerpt_100_words": "**Edited version:**\n\nModel monitoring tracks a deployed model's behavior over time to catch degradation before it causes harm. The problem is that the statistical relationships learned during training aren't guaranteed to hold, because the world keeps changing. Practitioners distinguish data drift, where input feature distributions shift, from concept drift, where the relationship between features and target changes. Data drift needs no labels \u2014 you simply compare recent feature distributions against a training reference \u2014 which makes it a useful early warning signal. Concept drift is harder, since confirming it requires ground truth that often arrives weeks or months late. A \u2026",
+          "full_length_words": 211,
+          "truncated": false
+        }
+      }
+    }
+  },
+  "equivalence": {
+    "prompt_ids": [
+      "code_01",
+      "explain_01",
+      "factual_01"
+    ],
+    "pairs": [
+      {
+        "model": "claude-opus-4-8",
+        "prompt_id": "code_01",
+        "async_median": 820.0,
+        "batch_median": 852.0,
+        "delta": 32.0,
+        "rel_gap_pct": 3.902439024390244,
+        "async_n": 5,
+        "batch_n": 5
+      },
+      {
+        "model": "claude-opus-4-8",
+        "prompt_id": "explain_01",
+        "async_median": 778.0,
+        "batch_median": 872.0,
+        "delta": 94.0,
+        "rel_gap_pct": 12.082262210796916,
+        "async_n": 5,
+        "batch_n": 5
+      },
+      {
+        "model": "claude-opus-4-8",
+        "prompt_id": "factual_01",
+        "async_median": 584.0,
+        "batch_median": 590.0,
+        "delta": 6.0,
+        "rel_gap_pct": 1.0273972602739725,
+        "async_n": 5,
+        "batch_n": 5
+      },
+      {
+        "model": "claude-opus-5",
+        "prompt_id": "code_01",
+        "async_median": 1160.0,
+        "batch_median": 1083.0,
+        "delta": -77.0,
+        "rel_gap_pct": 6.637931034482758,
+        "async_n": 5,
+        "batch_n": 5
+      },
+      {
+        "model": "claude-opus-5",
+        "prompt_id": "explain_01",
+        "async_median": 1986.0,
+        "batch_median": 2022.0,
+        "delta": 36.0,
+        "rel_gap_pct": 1.812688821752266,
+        "async_n": 5,
+        "batch_n": 5
+      },
+      {
+        "model": "claude-opus-5",
+        "prompt_id": "factual_01",
+        "async_median": 855.0,
+        "batch_median": 775.0,
+        "delta": -80.0,
+        "rel_gap_pct": 9.35672514619883,
+        "async_n": 5,
+        "batch_n": 5
+      }
+    ],
+    "max_rel_gap_pct": 12.082262210796916
+  },
+  "inference": {
+    "unit_of_analysis": "prompt",
+    "n_pairs": 25,
+    "runs_per_prompt": 5,
+    "clustering_note": "Each model produced 125 responses, but they are 5 runs clustered within 25 prompts. Runs of the same prompt are not independent, so the 5 runs are collapsed to a per-prompt median before testing, and the bootstrap resamples prompts rather than responses.",
+    "wilcoxon": {
+      "text_tokens": {
+        "n_pairs": 25,
+        "n_nonzero": 25,
+        "statistic": 1.0,
+        "p_value": 1.1920928955078125e-07,
+        "method": "exact",
+        "min_attainable_p": 5.960464477539063e-08,
+        "median_paired_diff": 536.0,
+        "n_pairs_favouring_opus5": 24,
+        "direction": "claude-opus-5 higher"
+      },
+      "output_tokens": {
+        "n_pairs": 25,
+        "n_nonzero": 25,
+        "statistic": 1.0,
+        "p_value": 1.1920928955078125e-07,
+        "method": "exact",
+        "min_attainable_p": 5.960464477539063e-08,
+        "median_paired_diff": 1215.0,
+        "n_pairs_favouring_opus5": 24,
+        "direction": "claude-opus-5 higher"
+      },
+      "thinking_tokens_approx": {
+        "n_pairs": 25,
+        "n_nonzero": 25,
+        "statistic": 10.0,
+        "p_value": 4.069645335632427e-05,
+        "method": "exact",
+        "min_attainable_p": 5.960464477539063e-08,
+        "median_paired_diff": 725.0,
+        "n_pairs_favouring_opus5": 21,
+        "direction": "claude-opus-5 higher"
+      },
+      "preamble_tokens": {
+        "n_pairs": 25,
+        "n_nonzero": 5,
+        "statistic": 5.0,
+        "p_value": 0.5001842570707944,
+        "method": "exact",
+        "min_attainable_p": 0.0625,
+        "median_paired_diff": 0.0,
+        "n_pairs_favouring_opus5": 1,
+        "direction": "claude-opus-4-8 higher"
+      },
+      "structure_density": {
+        "n_pairs": 25,
+        "n_nonzero": 23,
+        "statistic": 22.0,
+        "p_value": 0.0004184993344693441,
+        "method": "exact",
+        "min_attainable_p": 2.384185791015625e-07,
+        "median_paired_diff": -3.6569536569536565,
+        "n_pairs_favouring_opus5": 4,
+        "direction": "claude-opus-4-8 higher"
+      },
+      "fk_grade": {
+        "n_pairs": 25,
+        "n_nonzero": 25,
+        "statistic": 114.0,
+        "p_value": 0.2002161741256714,
+        "method": "exact",
+        "min_attainable_p": 5.960464477539063e-08,
+        "median_paired_diff": -0.3540211195143286,
+        "n_pairs_favouring_opus5": 10,
+        "direction": "claude-opus-4-8 higher"
+      },
+      "word_count": {
+        "n_pairs": 25,
+        "n_nonzero": 24,
+        "statistic": 3.0,
+        "p_value": 2.6666246149746295e-05,
+        "method": "exact",
+        "min_attainable_p": 1.1920928955078125e-07,
+        "median_paired_diff": 139.0,
+        "n_pairs_favouring_opus5": 22,
+        "direction": "claude-opus-5 higher"
+      }
+    },
+    "bootstrap": {
+      "text_tokens": {
+        "ALL": {
+          "n_clusters": 25,
+          "n_boot": 20000,
+          "median_baseline": 844.0,
+          "median_other": 1273.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.5082938388625593,
+          "ratio_ci": [
+            1.3837902264600714,
+            1.878440366972477
+          ],
+          "diff": 429.0,
+          "diff_ci": [
+            309.0,
+            773.0
+          ]
+        },
+        "factual": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 609.0,
+          "median_other": 1000.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.6420361247947455,
+          "ratio_ci": [
+            1.2717770034843205,
+            1.7521865889212829
+          ],
+          "diff": 391.0,
+          "diff_ci": [
+            156.0,
+            516.0
+          ]
+        },
+        "code": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 1272.0,
+          "median_other": 2212.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.7389937106918238,
+          "ratio_ci": [
+            1.2861771058315334,
+            1.8616352201257862
+          ],
+          "diff": 940.0,
+          "diff_ci": [
+            265.0,
+            1096.0
+          ]
+        },
+        "explain": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 884.0,
+          "median_other": 1728.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.9547511312217194,
+          "ratio_ci": [
+            1.687559354226021,
+            2.32903981264637
+          ],
+          "diff": 844.0,
+          "diff_ci": [
+            539.0,
+            1236.0
+          ]
+        },
+        "recommend": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 1023.0,
+          "median_other": 1650.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.6129032258064515,
+          "ratio_ci": [
+            1.3447432762836187,
+            1.756166982922201
+          ],
+          "diff": 627.0,
+          "diff_ci": [
+            334.0,
+            797.0
+          ]
+        },
+        "condense": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 226.0,
+          "median_other": 344.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.5221238938053097,
+          "ratio_ci": [
+            1.3376623376623376,
+            1.7601626016260163
+          ],
+          "diff": 118.0,
+          "diff_ci": [
+            77.0,
+            163.0
+          ]
+        }
+      },
+      "output_tokens": {
+        "ALL": {
+          "n_clusters": 25,
+          "n_boot": 20000,
+          "median_baseline": 840.0,
+          "median_other": 2050.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 2.4404761904761907,
+          "ratio_ci": [
+            1.8429752066115703,
+            2.914285714285714
+          ],
+          "diff": 1210.0,
+          "diff_ci": [
+            589.0,
+            1795.0
+          ]
+        },
+        "factual": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 605.0,
+          "median_other": 1330.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 2.1983471074380163,
+          "ratio_ci": [
+            1.6175438596491227,
+            2.7244897959183674
+          ],
+          "diff": 725.0,
+          "diff_ci": [
+            352.0,
+            1183.0
+          ]
+        },
+        "code": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 1337.0,
+          "median_other": 3505.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 2.6215407629020193,
+          "ratio_ci": [
+            1.3893709327548807,
+            2.6742616033755273
+          ],
+          "diff": 2168.0,
+          "diff_ci": [
+            359.0,
+            2233.0
+          ]
+        },
+        "explain": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 880.0,
+          "median_other": 2558.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 2.9068181818181817,
+          "ratio_ci": [
+            2.5287671232876714,
+            3.1636363636363636
+          ],
+          "diff": 1678.0,
+          "diff_ci": [
+            1116.0,
+            2187.0
+          ]
+        },
+        "recommend": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 1019.0,
+          "median_other": 3049.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 2.9921491658488715,
+          "ratio_ci": [
+            2.528214616096207,
+            3.3516028955532575
+          ],
+          "diff": 2030.0,
+          "diff_ci": [
+            1458.0,
+            2274.0
+          ]
+        },
+        "condense": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 233.0,
+          "median_other": 376.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.613733905579399,
+          "ratio_ci": [
+            1.351931330472103,
+            1.70995670995671
+          ],
+          "diff": 143.0,
+          "diff_ci": [
+            82.0,
+            161.0
+          ]
+        }
+      },
+      "thinking_tokens_approx": {
+        "ALL": {
+          "n_clusters": 25,
+          "n_boot": 20000,
+          "median_baseline": -4.0,
+          "median_other": 690.0,
+          "ratio_degenerate_replicate_fraction": 0.997,
+          "ratio": null,
+          "ratio_ci": null,
+          "ratio_note": "the baseline median is zero in 99.7% of bootstrap replicates, so a ratio is not meaningful; use the difference CI",
+          "diff": 694.0,
+          "diff_ci": [
+            199.0,
+            958.0
+          ]
+        },
+        "factual": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": -4.0,
+          "median_other": 404.0,
+          "ratio_degenerate_replicate_fraction": 1.0,
+          "ratio": null,
+          "ratio_ci": null,
+          "ratio_note": "the baseline median is zero in 100.0% of bootstrap replicates, so a ratio is not meaningful; use the difference CI",
+          "diff": 408.0,
+          "diff_ci": [
+            138.0,
+            560.0
+          ]
+        },
+        "code": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 62.0,
+          "median_other": 1056.0,
+          "ratio_degenerate_replicate_fraction": 0.25835,
+          "ratio": null,
+          "ratio_ci": null,
+          "ratio_note": "the baseline median is zero in 25.8% of bootstrap replicates, so a ratio is not meaningful; use the difference CI",
+          "diff": 994.0,
+          "diff_ci": [
+            120.0,
+            1231.0
+          ]
+        },
+        "explain": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": -4.0,
+          "median_other": 762.0,
+          "ratio_degenerate_replicate_fraction": 1.0,
+          "ratio": null,
+          "ratio_ci": null,
+          "ratio_note": "the baseline median is zero in 100.0% of bootstrap replicates, so a ratio is not meaningful; use the difference CI",
+          "diff": 766.0,
+          "diff_ci": [
+            566.0,
+            877.0
+          ]
+        },
+        "recommend": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": -4.0,
+          "median_other": 1206.0,
+          "ratio_degenerate_replicate_fraction": 1.0,
+          "ratio": null,
+          "ratio_ci": null,
+          "ratio_note": "the baseline median is zero in 100.0% of bootstrap replicates, so a ratio is not meaningful; use the difference CI",
+          "diff": 1210.0,
+          "diff_ci": [
+            1084.0,
+            1667.0
+          ]
+        },
+        "condense": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 12.0,
+          "median_other": 12.0,
+          "ratio_degenerate_replicate_fraction": 0.0044,
+          "ratio": 1.0,
+          "ratio_ci": [
+            0.7692307692307693,
+            1.25
+          ],
+          "diff": 0.0,
+          "diff_ci": [
+            -3.0,
+            3.0
+          ]
+        }
+      },
+      "preamble_tokens": {
+        "ALL": {
+          "n_clusters": 25,
+          "n_boot": 20000,
+          "median_baseline": 0.0,
+          "median_other": 0.0,
+          "ratio_degenerate_replicate_fraction": 0.99975,
+          "ratio": null,
+          "ratio_ci": null,
+          "ratio_note": "the baseline median is zero in 100.0% of bootstrap replicates, so a ratio is not meaningful; use the difference CI",
+          "diff": 0.0,
+          "diff_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "factual": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 0.0,
+          "median_other": 0.0,
+          "ratio_degenerate_replicate_fraction": 1.0,
+          "ratio": null,
+          "ratio_ci": null,
+          "ratio_note": "the baseline median is zero in 100.0% of bootstrap replicates, so a ratio is not meaningful; use the difference CI",
+          "diff": 0.0,
+          "diff_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "code": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 38.0,
+          "median_other": 20.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 0.5263157894736842,
+          "ratio_ci": [
+            0.14634146341463414,
+            2.169811320754717
+          ],
+          "diff": -18.0,
+          "diff_ci": [
+            -35.0,
+            62.0
+          ]
+        },
+        "explain": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 0.0,
+          "median_other": 0.0,
+          "ratio_degenerate_replicate_fraction": 1.0,
+          "ratio": null,
+          "ratio_ci": null,
+          "ratio_note": "the baseline median is zero in 100.0% of bootstrap replicates, so a ratio is not meaningful; use the difference CI",
+          "diff": 0.0,
+          "diff_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "recommend": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 0.0,
+          "median_other": 0.0,
+          "ratio_degenerate_replicate_fraction": 1.0,
+          "ratio": null,
+          "ratio_ci": null,
+          "ratio_note": "the baseline median is zero in 100.0% of bootstrap replicates, so a ratio is not meaningful; use the difference CI",
+          "diff": 0.0,
+          "diff_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "condense": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 0.0,
+          "median_other": 0.0,
+          "ratio_degenerate_replicate_fraction": 1.0,
+          "ratio": null,
+          "ratio_ci": null,
+          "ratio_note": "the baseline median is zero in 100.0% of bootstrap replicates, so a ratio is not meaningful; use the difference CI",
+          "diff": 0.0,
+          "diff_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "structure_density": {
+        "ALL": {
+          "n_clusters": 25,
+          "n_boot": 20000,
+          "median_baseline": 8.60215053763441,
+          "median_other": 4.089709762532982,
+          "ratio_degenerate_replicate_fraction": 0.00015,
+          "ratio": 0.47542875989445904,
+          "ratio_ci": [
+            0.41166712221509816,
+            0.5861200231928874
+          ],
+          "diff": -4.512440775101428,
+          "diff_ci": [
+            -6.057772236076476,
+            -2.959272636691992
+          ]
+        },
+        "factual": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 10.81081081081081,
+          "median_other": 5.288461538461538,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 0.4891826923076923,
+          "ratio_ci": [
+            0.36756756756756753,
+            0.6369406537607109
+          ],
+          "diff": -5.522349272349272,
+          "diff_ci": [
+            -7.32412204951065,
+            -3.5480254142269843
+          ]
+        },
+        "code": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 11.009174311926607,
+          "median_other": 6.741573033707865,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 0.6123595505617976,
+          "ratio_ci": [
+            0.3552795031055901,
+            0.9739130434782608
+          ],
+          "diff": -4.267601278218742,
+          "diff_ci": [
+            -10.369630369630368,
+            -0.2329192546583858
+          ]
+        },
+        "explain": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 7.269155206286837,
+          "median_other": 3.9358600583090384,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 0.541446694507919,
+          "ratio_ci": [
+            0.4398138354135816,
+            0.6876048178075926
+          ],
+          "diff": -3.3332951479777986,
+          "diff_ci": [
+            -4.297724543123316,
+            -1.959118315060211
+          ]
+        },
+        "recommend": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 11.1716621253406,
+          "median_other": 4.772234273318872,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 0.42717316544098194,
+          "ratio_ci": [
+            0.3494934876989869,
+            0.5346963720206678
+          ],
+          "diff": -6.399427852021728,
+          "diff_ci": [
+            -7.306966276848424,
+            -4.613674774046586
+          ]
+        },
+        "condense": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 0.0,
+          "median_other": 0.6802721088435374,
+          "ratio_degenerate_replicate_fraction": 1.0,
+          "ratio": null,
+          "ratio_ci": null,
+          "ratio_note": "the baseline median is zero in 100.0% of bootstrap replicates, so a ratio is not meaningful; use the difference CI",
+          "diff": 0.6802721088435374,
+          "diff_ci": [
+            0.0,
+            2.7906976744186047
+          ]
+        }
+      },
+      "fk_grade": {
+        "ALL": {
+          "n_clusters": 25,
+          "n_boot": 20000,
+          "median_baseline": 9.878532494758915,
+          "median_other": 10.022573033707864,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.014581167701313,
+          "ratio_ci": [
+            0.9227594040585805,
+            1.109035344696075
+          ],
+          "diff": 0.14404053894894986,
+          "diff_ci": [
+            -0.8166932691696864,
+            1.0439150891150852
+          ]
+        },
+        "factual": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 10.214677033492823,
+          "median_other": 11.066960347637153,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.083437127904268,
+          "ratio_ci": [
+            1.002724205452508,
+            1.2566491521299596
+          ],
+          "diff": 0.85228331414433,
+          "diff_ci": [
+            0.027826878870250482,
+            2.284049141395691
+          ]
+        },
+        "code": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 10.31922619047619,
+          "median_other": 8.76291666666667,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 0.8491835051308528,
+          "ratio_ci": [
+            0.7231220823313059,
+            0.9442067271716698
+          ],
+          "diff": -1.5563095238095208,
+          "diff_ci": [
+            -3.2337969437969463,
+            -0.4974359772852175
+          ]
+        },
+        "explain": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 8.226386315383134,
+          "median_other": 7.9981542312858735,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 0.9722560945538781,
+          "ratio_ci": [
+            0.8862893020061803,
+            1.1420461211022472
+          ],
+          "diff": -0.22823208409726092,
+          "diff_ci": [
+            -0.8530064236838442,
+            1.116746179173422
+          ]
+        },
+        "recommend": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 9.414335031126203,
+          "median_other": 9.719399399399403,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.032404239626546,
+          "ratio_ci": [
+            0.9559954707781011,
+            1.1272955587921036
+          ],
+          "diff": 0.30506436827320016,
+          "diff_ci": [
+            -0.4311259662801561,
+            1.2079616279974914
+          ]
+        },
+        "condense": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 15.036851851851853,
+          "median_other": 13.396340508806265,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 0.8909006114306066,
+          "ratio_ci": [
+            0.8003950812280282,
+            0.9591199902923183
+          ],
+          "diff": -1.6405113430455884,
+          "diff_ci": [
+            -2.926589468188258,
+            -0.522446524064172
+          ]
+        }
+      },
+      "word_count": {
+        "ALL": {
+          "n_clusters": 25,
+          "n_boot": 20000,
+          "median_baseline": 223.0,
+          "median_other": 369.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.654708520179372,
+          "ratio_ci": [
+            1.2938388625592416,
+            1.8827586206896552
+          ],
+          "diff": 146.0,
+          "diff_ci": [
+            53.0,
+            257.0
+          ]
+        },
+        "factual": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 223.0,
+          "median_other": 398.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.7847533632286996,
+          "ratio_ci": [
+            1.2985781990521328,
+            1.8923766816143497
+          ],
+          "diff": 175.0,
+          "diff_ci": [
+            63.0,
+            199.0
+          ]
+        },
+        "code": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 127.0,
+          "median_other": 171.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.3464566929133859,
+          "ratio_ci": [
+            1.0656934306569343,
+            1.7251908396946565
+          ],
+          "diff": 44.0,
+          "diff_ci": [
+            9.0,
+            95.0
+          ]
+        },
+        "explain": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 393.0,
+          "median_other": 852.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 2.16793893129771,
+          "ratio_ci": [
+            1.9405940594059405,
+            2.4160756501182035
+          ],
+          "diff": 459.0,
+          "diff_ci": [
+            332.0,
+            599.0
+          ]
+        },
+        "recommend": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 334.0,
+          "median_other": 638.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.910179640718563,
+          "ratio_ci": [
+            1.6185897435897436,
+            2.0237388724035608
+          ],
+          "diff": 304.0,
+          "diff_ci": [
+            193.0,
+            345.0
+          ]
+        },
+        "condense": {
+          "n_clusters": 5,
+          "n_boot": 20000,
+          "median_baseline": 120.0,
+          "median_other": 162.0,
+          "ratio_degenerate_replicate_fraction": 0.0,
+          "ratio": 1.35,
+          "ratio_ci": [
+            1.224,
+            1.4957264957264957
+          ],
+          "diff": 42.0,
+          "diff_ci": [
+            28.0,
+            58.0
+          ]
+        }
+      }
+    },
+    "length_ratio_condense": {
+      "claude-opus-4-8": {
+        "median": 0.8066666666666666,
+        "ci": [
+          0.7905405405405406,
+          0.8223684210526315
+        ],
+        "n_clusters": 5,
+        "n_boot": 20000,
+        "ci_includes_1": false,
+        "strictly_above_1": false
+      },
+      "claude-opus-5": {
+        "median": 1.08,
+        "ci": [
+          1.006578947368421,
+          1.1824324324324325
+        ],
+        "n_clusters": 5,
+        "n_boot": 20000,
+        "ci_includes_1": false,
+        "strictly_above_1": true
+      }
+    },
+    "per_category_tests": {
+      "run": false,
+      "n_prompts_per_category": 5,
+      "min_attainable_two_sided_p": 0.0625,
+      "reason": "With only 5 prompts per category, the smallest two-sided p a signed-rank test can return is 0.062 even when every prompt moves the same way. Category-level claims carry bootstrap confidence intervals instead of p-values."
+    }
+  },
+  "rules": {
+    "preamble_rules_text": "# Preamble detection rules.\n#\n# HOW THE RULE WORKS\n#\n#   category == \"code\":\n#       The preamble is everything before the first fenced code block (```).\n#       If the response contains no fenced block at all, the response is\n#       flagged no_code_block=true and preamble_tokens is left null rather\n#       than scoring the entire response as preamble.\n#\n#   all other categories:\n#       The response is split into sentences. Leading sentences are skipped\n#       while they match any pattern below. Scanning STOPS at the first\n#       sentence that does not match; that sentence begins the body.\n#       The preamble is everything before it.\n#\n# Patterns are Python regexes, matched case-insensitively and anchored at the\n# start of a sentence (re.match). Lines starting with # and blank lines are\n# ignored.\n#\n# DESIGN NOTE: this list is deliberately conservative. It targets pure\n# throat-clearing that carries no answer content. Phrases that look like\n# hedging but do carry content -- \"It depends on ...\", \"The short answer is\n# ...\" -- are intentionally NOT listed, because skipping them would discard\n# substantive text and understate the body.\n\n# Acknowledgement of the question itself\n(that's|thats|what)\\s+(a\\s+)?(great|good|excellent|interesting|fair)\\s+question\n(great|good|excellent|interesting)\\s+question\nthis\\s+is\\s+a\\s+(common|frequent|classic)\\s+(question|point\\s+of\\s+confusion)\n\n# Offers of assistance\n(i'd|i\\s+would)\\s+be\\s+happy\\s+to\nhappy\\s+to\\s+help\n(sure|certainly|absolutely|of\\s+course)\\s*[,!.]\nlet\\s+me\\s+help\n\n# Announcing structure instead of providing it\nlet('s|\\s+us|\\s+me)\\s+(break\\s+(this|it)\\s+down|walk\\s+through|dive\\s+in|start|unpack\\s+(this|it))\n(before\\s+we\\s+(dive\\s+in|begin|start))\nhere('s|\\s+is)\\s+(a\\s+)?(breakdown|rundown|overview|quick\\s+overview)\ni'll\\s+(walk\\s+you\\s+through|break\\s+(this|it)\\s+down|explain)\n\n# Contentless scene-setting\nthere\\s+are\\s+(several|a\\s+number\\s+of|many|multiple)\\s+(factors|considerations|things|aspects)\nthis\\s+is\\s+(a\\s+)?(nuanced|multifaceted|complex|subtle)\\s+(topic|question|issue|area)\n(great|good)\\s+to\\s+(see|hear)\n"
+  },
+  "plots": [
+    "plots/text_tokens.png",
+    "plots/output_tokens.png",
+    "plots/thinking_tokens_approx.png",
+    "plots/preamble_tokens.png",
+    "plots/structure_density.png",
+    "plots/fk_grade.png",
+    "plots/word_count.png"
+  ]
+}
